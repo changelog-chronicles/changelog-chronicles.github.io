@@ -3,6 +3,16 @@
   "github": "https://github.com/astral-sh/ty",
   "releases": [
     {
+      "version": "0.0.113",
+      "tag": "0.0.113",
+      "date": "2026-11-29T02:35:31+00:00",
+      "kind": "maintenance",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/astral-sh/ty/releases/tag/0.0.113",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.0.112",
       "tag": "0.0.112",
       "date": "2026-11-26T16:24:29+00:00",
