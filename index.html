@@ -27,17 +27,107 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">24</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">23</span></button>
 
-  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">16</span></button>
+  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">13</span></button>
 
-  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">12</span></button>
+  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">16</span></button>
 
   <button type="button" class="kind kind-maintenance" data-kind="maintenance" aria-pressed="false">maintenance <span class="count">8</span></button>
 
 </div>
 
 <ol class="releases">
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-11-30T21:58:09+00:00">2026-11-30</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-11-30/lancedb_21_58.html">v0.42.1</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-11-30T19:42:54+00:00">2026-11-30</time>
+      <a class="project" href="projects/ty.html">ty</a>
+      <a class="version" href="releases/2026-11-30/ty_19_42.html">0.0.115</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-11-30T18:03:38+00:00">2026-11-30</time>
+      <a class="project" href="projects/pandas.html">pandas</a>
+      <a class="version" href="releases/2026-11-30/pandas_18_03.html">v3.1.2</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-11-30T14:50:11+00:00">2026-11-30</time>
+      <a class="project" href="projects/narwhals.html">narwhals</a>
+      <a class="version" href="releases/2026-11-30/narwhals_14_50.html">v2.30.0</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Behavior changed: str.tail(0) now returns empty strings, mean_horizontal returns null for all-null rows, and Series.hist counts are integers; check code relying on old results.</p>
+  <p class="new">Bin values into intervals with the new Expr and Series bin_intervals method.</p>
+  
+
+  </li>
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-11-30T10:57:30+00:00">2026-11-30</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-11-30/lancedb_10_57.html">v0.42.0</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-11-30T02:41:35+00:00">2026-11-30</time>
+      <a class="project" href="projects/ty.html">ty</a>
+      <a class="version" href="releases/2026-11-30/ty_02_41.html">0.0.114</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
 
   <li data-kind="maintenance">
     <div class="head">
@@ -846,96 +936,6 @@
   
   <p class="new">Resolve pytest fixtures registered through pytest_plugins in the language server.</p>
   
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-12T22:10:19+00:00">2026-11-12</time>
-      <a class="project" href="projects/ty.html">ty</a>
-      <a class="version" href="releases/2026-11-12/ty_22_10.html">0.0.102</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> The invalid-return-type rule is split into three rules and several rules are renamed, so update any ty configuration or suppressions that name them.</p>
-  
-  
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-12T21:04:51+00:00">2026-11-12</time>
-      <a class="project" href="projects/dagster.html">dagster</a>
-      <a class="version" href="releases/2026-11-12/dagster_21_04.html">1.13.30</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Python 3.10 is no longer supported; Dagster now requires Python 3.11 or later, so upgrade your Python environment first.</p>
-  <p class="new">Copy the latest asset materializations from one deployment to another while keeping their original timestamps.</p>
-  
-
-  </li>
-
-  <li data-kind="feature">
-    <div class="head">
-      <time datetime="2026-11-12T17:55:55+00:00">2026-11-12</time>
-      <a class="project" href="projects/ruff.html">ruff</a>
-      <a class="version" href="releases/2026-11-12/ruff_17_55.html">0.17.5</a>
-      <span class="kind kind-feature">feature</span>
-      
-    </div>
-    
-  
-  <p class="new">Enable preview rule ASYNC401 to flag pytest raises used with exception groups in async code.</p>
-  
-
-  </li>
-
-  <li data-kind="feature">
-    <div class="head">
-      <time datetime="2026-11-12T17:03:07+00:00">2026-11-12</time>
-      <a class="project" href="projects/uv.html">uv</a>
-      <a class="version" href="releases/2026-11-12/uv_17_03.html">0.13.8</a>
-      <span class="kind kind-feature">feature</span>
-      
-    </div>
-    
-  
-  <p class="new">Install CPython 3.16.0a2 as a managed Python version.</p>
-  
-
-  </li>
-
-  <li data-kind="feature">
-    <div class="head">
-      <time datetime="2026-11-12T09:53:01+00:00">2026-11-12</time>
-      <a class="project" href="projects/dbt.html">dbt</a>
-      <a class="version" href="releases/2026-11-12/dbt_09_53.html">v1.12.7</a>
-      <span class="kind kind-feature">feature</span>
-      
-    </div>
-    
-  
-  <p class="new">Add a builtin_macros_prefer_overrides behavior flag so adapter overrides are preferred over base implementations for builtin macros.</p>
-  
-
-  </li>
-
-  <li data-kind="fix">
-    <div class="head">
-      <time datetime="2026-11-11T13:54:34+00:00">2026-11-11</time>
-      <a class="project" href="projects/ty.html">ty</a>
-      <a class="version" href="releases/2026-11-11/ty_13_54.html">0.0.101</a>
-      <span class="kind kind-fix">fix</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
 
   </li>
 
