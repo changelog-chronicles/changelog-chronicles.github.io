@@ -3,6 +3,16 @@
   "github": "https://github.com/streamlit/streamlit",
   "releases": [
     {
+      "version": "1.68.0",
+      "tag": "1.68.0",
+      "date": "2026-12-01T21:32:32+00:00",
+      "kind": "breaking",
+      "new": "Add a divider option to st.columns so you can draw dividing lines between columns.",
+      "breaking": "AppTest pills options now include at.bottom and keep icons, so tests that compare pill option values may need updating.",
+      "link": "https://github.com/streamlit/streamlit/releases/tag/1.68.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "1.67.0",
       "tag": "1.67.0",
       "date": "2026-11-05T19:54:01+00:00",

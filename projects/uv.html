@@ -30,13 +30,43 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">2</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">3</span></button>
 
-  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">4</span></button>
+  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">5</span></button>
 
 </div>
 
 <ol class="releases">
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-01T22:25:48+00:00">2026-12-01</time>
+      
+      <a class="version" href="../releases/2026-12-01/uv_22_25.html">0.13.12</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Get a warning when version-scoped overrides or exclusions target dynamic local packages, as a preview feature.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-01T18:57:58+00:00">2026-12-01</time>
+      
+      <a class="version" href="../releases/2026-12-01/uv_18_57.html">0.13.11</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Lockfiles recording preview features now require those features enabled, even with frozen; enable the needed preview features or uv will refuse the lockfile.</p>
+  <p class="new">Select ty 1.x by default in uv check when no version is locked or requested.</p>
+  
+
+  </li>
 
   <li data-kind="feature">
     <div class="head">

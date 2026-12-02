@@ -3,6 +3,26 @@
   "github": "https://github.com/astral-sh/uv",
   "releases": [
     {
+      "version": "0.13.12",
+      "tag": "0.13.12",
+      "date": "2026-12-01T22:25:48+00:00",
+      "kind": "feature",
+      "new": "Get a warning when version-scoped overrides or exclusions target dynamic local packages, as a preview feature.",
+      "breaking": "",
+      "link": "https://github.com/astral-sh/uv/releases/tag/0.13.12",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
+      "version": "0.13.11",
+      "tag": "0.13.11",
+      "date": "2026-12-01T18:57:58+00:00",
+      "kind": "breaking",
+      "new": "Select ty 1.x by default in uv check when no version is locked or requested.",
+      "breaking": "Lockfiles recording preview features now require those features enabled, even with frozen; enable the needed preview features or uv will refuse the lockfile.",
+      "link": "https://github.com/astral-sh/uv/releases/tag/0.13.11",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.13.10",
       "tag": "0.13.10",
       "date": "2026-11-24T21:15:44+00:00",

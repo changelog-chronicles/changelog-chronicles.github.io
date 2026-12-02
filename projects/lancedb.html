@@ -30,7 +30,7 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">9</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">10</span></button>
 
   <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">2</span></button>
 
@@ -41,6 +41,21 @@
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-01T13:23:38+00:00">2026-12-01</time>
+      
+      <a class="version" href="../releases/2026-12-01/lancedb_13_23.html">v0.43.0-beta.0</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Permutation.__getitem__ now returns a single row, and SQL descriptions for views, functions and secrets now request JSON; update code that parses these.</p>
+  <p class="new">Add support for checking out a table at a specific timestamp in Python.</p>
+  
+
+  </li>
 
   <li data-kind="fix">
     <div class="head">

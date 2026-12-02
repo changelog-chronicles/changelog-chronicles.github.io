@@ -3,6 +3,16 @@
   "github": "https://github.com/astral-sh/ty",
   "releases": [
     {
+      "version": "1.0.0",
+      "tag": "1.0.0",
+      "date": "2026-12-01T16:48:40+00:00",
+      "kind": "feature",
+      "new": "Run ty as a production-ready type checker with a stable 1.0 release and a versioning policy.",
+      "breaking": "",
+      "link": "https://github.com/astral-sh/ty/releases/tag/1.0.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.0.115",
       "tag": "0.0.115",
       "date": "2026-11-30T19:42:54+00:00",
