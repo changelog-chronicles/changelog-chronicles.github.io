@@ -3,6 +3,16 @@
   "github": "https://github.com/dbt-labs/dbt",
   "releases": [
     {
+      "version": "1.12.8",
+      "tag": "v1.12.8",
+      "date": "2026-12-02T09:30:41+00:00",
+      "kind": "fix",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/dbt-labs/dbt/releases/tag/v1.12.8",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "1.12.7",
       "tag": "v1.12.7",
       "date": "2026-11-12T09:53:01+00:00",

@@ -30,13 +30,28 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">5</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">6</span></button>
 
   <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">5</span></button>
 
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-02T23:00:18+00:00">2026-12-02</time>
+      
+      <a class="version" href="../releases/2026-12-02/dlt_23_00.html">1.33.0</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> A nested table whose write disposition differs from its root now raises SchemaCorruptedException; give the nested table a primary key to decouple it.</p>
+  <p class="new">Update installed verified sources in place while keeping your local edits, with three-way merge and conflict options.</p>
+  
+
+  </li>
 
   <li data-kind="breaking">
     <div class="head">

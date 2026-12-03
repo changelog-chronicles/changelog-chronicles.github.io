@@ -27,17 +27,62 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">25</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">26</span></button>
 
   <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">13</span></button>
 
-  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">13</span></button>
+  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">12</span></button>
 
   <button type="button" class="kind kind-maintenance" data-kind="maintenance" aria-pressed="false">maintenance <span class="count">9</span></button>
 
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-02T23:00:18+00:00">2026-12-02</time>
+      <a class="project" href="projects/dlt.html">dlt</a>
+      <a class="version" href="releases/2026-12-02/dlt_23_00.html">1.33.0</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> A nested table whose write disposition differs from its root now raises SchemaCorruptedException; give the nested table a primary key to decouple it.</p>
+  <p class="new">Update installed verified sources in place while keeping your local edits, with three-way merge and conflict options.</p>
+  
+
+  </li>
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-12-02T09:30:41+00:00">2026-12-02</time>
+      <a class="project" href="projects/dbt.html">dbt</a>
+      <a class="version" href="releases/2026-12-02/dbt_09_30.html">v1.12.8</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-02T08:02:13+00:00">2026-12-02</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-12-02/lancedb_08_02.html">v0.43.0-beta.1</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Track index build progress in Rust by passing progress callbacks to create_index.</p>
+  
+
+  </li>
 
   <li data-kind="feature">
     <div class="head">
@@ -890,51 +935,6 @@
     
   <p class="breaking"><strong>Breaking:</strong> Function terminal results now expose a descriptor refresh plan and Python Function globals are captured differently; check code relying on the old behavior.</p>
   <p class="new">Capture Arrow and structured Function globals in Python functions so they can be used inside those functions.</p>
-  
-
-  </li>
-
-  <li data-kind="fix">
-    <div class="head">
-      <time datetime="2026-11-16T20:47:46+00:00">2026-11-16</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-16/lancedb_20_47.html">v0.42.0-beta.17</a>
-      <span class="kind kind-fix">fix</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
-
-  </li>
-
-  <li data-kind="fix">
-    <div class="head">
-      <time datetime="2026-11-16T12:38:19+00:00">2026-11-16</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-16/lancedb_12_38.html">v0.42.0-beta.16</a>
-      <span class="kind kind-fix">fix</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
-
-  </li>
-
-  <li data-kind="feature">
-    <div class="head">
-      <time datetime="2026-11-15T14:49:53+00:00">2026-11-15</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-15/lancedb_14_49.html">v0.42.0-beta.15</a>
-      <span class="kind kind-feature">feature</span>
-      
-    </div>
-    
-  
-  <p class="new">Filter server-side job listings using newly exposed filters.</p>
   
 
   </li>

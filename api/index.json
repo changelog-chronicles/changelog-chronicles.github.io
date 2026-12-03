@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:01:02+00:00",
+  "updated": "2026-12-03T02:00:53+00:00",
   "packages": [
     {
       "package": "altair",
@@ -18,16 +18,16 @@
     {
       "package": "dbt-core",
       "url": "api/dbt-core.json",
-      "latest_version": "1.12.7",
-      "latest_date": "2026-11-12T09:53:01+00:00",
-      "updated": "2026-11-17T20:25:54+00:00"
+      "latest_version": "1.12.8",
+      "latest_date": "2026-12-02T09:30:41+00:00",
+      "updated": "2026-12-03T02:00:51+00:00"
     },
     {
       "package": "dlt",
       "url": "api/dlt.json",
-      "latest_version": "1.32.0",
-      "latest_date": "2026-10-29T23:35:12+00:00",
-      "updated": "2026-11-17T20:30:19+00:00"
+      "latest_version": "1.33.0",
+      "latest_date": "2026-12-02T23:00:18+00:00",
+      "updated": "2026-12-03T02:00:53+00:00"
     },
     {
       "package": "duckdb",

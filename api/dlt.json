@@ -3,6 +3,16 @@
   "github": "https://github.com/dlt-hub/dlt",
   "releases": [
     {
+      "version": "1.33.0",
+      "tag": "1.33.0",
+      "date": "2026-12-02T23:00:18+00:00",
+      "kind": "breaking",
+      "new": "Update installed verified sources in place while keeping your local edits, with three-way merge and conflict options.",
+      "breaking": "A nested table whose write disposition differs from its root now raises SchemaCorruptedException; give the nested table a primary key to decouple it.",
+      "link": "https://github.com/dlt-hub/dlt/releases/tag/1.33.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "1.32.0",
       "tag": "1.32.0",
       "date": "2026-10-29T23:35:12+00:00",
