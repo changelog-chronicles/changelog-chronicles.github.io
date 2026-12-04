@@ -31,13 +31,118 @@
 
   <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">13</span></button>
 
-  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">12</span></button>
+  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">13</span></button>
 
-  <button type="button" class="kind kind-maintenance" data-kind="maintenance" aria-pressed="false">maintenance <span class="count">9</span></button>
+  <button type="button" class="kind kind-maintenance" data-kind="maintenance" aria-pressed="false">maintenance <span class="count">8</span></button>
 
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T22:18:46+00:00">2026-12-03</time>
+      <a class="project" href="projects/marimo.html">marimo</a>
+      <a class="version" href="releases/2026-12-03/marimo_22_18.html">0.26.1</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Viewers of apps mounted in run mode can no longer use host API requests; storage listing and downloads now require edit access.</p>
+  <p class="new">Deliver notebook messages to Antigravity conversations through marimo pair connect, in the agy CLI, desktop app, and IDE.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T17:34:08+00:00">2026-12-03</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-12-03/lancedb_17_34.html">v0.43.0-beta.3</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> The release notes list the Python Function input Storage Integration bindings change as breaking without details; check code that uses those function inputs.</p>
+  <p class="new">Expose Function input Storage Integration bindings in the Python API.</p>
+  
+
+  </li>
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-12-03T13:10:50+00:00">2026-12-03</time>
+      <a class="project" href="projects/fastapi.html">fastapi</a>
+      <a class="version" href="releases/2026-12-03/fastapi_13_10.html">0.165.1</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-03T11:12:22+00:00">2026-12-03</time>
+      <a class="project" href="projects/ty.html">ty</a>
+      <a class="version" href="releases/2026-12-03/ty_11_12.html">1.1.0</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Offer completions for generated attributes and methods on Django model classes and instances in the language server.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T09:55:57+00:00">2026-12-03</time>
+      <a class="project" href="projects/dbt.html">dbt</a>
+      <a class="version" href="releases/2026-12-03/dbt_09_55.html">v2.0.15</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> state:modified and state:modified.macros now also select models when only a dispatched macro implementation changes, so CI selections may grow; review them.</p>
+  <p class="new">Allow empty or omitted artifact source account lists to include all accounts in the selected deployment.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T09:33:15+00:00">2026-12-03</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-12-03/lancedb_09_33.html">v0.43.0-beta.2</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Merge insert was reworked to be Scannable-based with spill support, so check any merge insert code against the new behavior.</p>
+  <p class="new">Stream query results with an optional total hit count instead of waiting for the full result set.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T08:14:47+00:00">2026-12-03</time>
+      <a class="project" href="projects/dbt.html">dbt</a>
+      <a class="version" href="releases/2026-12-03/dbt_08_14.html">v2.0.15-test-pypi</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Secrets from DBT_ENV_SECRET_ variables are now masked as ***** in all command output and telemetry; update anything that parsed or relied on those values.</p>
+  <p class="new">Include all accounts in the selected deployment by leaving the artifact source account list empty or omitted.</p>
+  
+
+  </li>
 
   <li data-kind="breaking">
     <div class="head">
@@ -830,111 +935,6 @@
     
   <p class="breaking"><strong>Breaking:</strong> Python 3.10 is no longer supported, so projects on that version must move to a newer Python before upgrading Typer.</p>
   
-  
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-18T09:21:09+00:00">2026-11-18</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-18/lancedb_09_21.html">v0.42.0-beta.20</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> The SDK now returns typed job handles for SQL compaction and data prewarm, so code using the old return values must be updated.</p>
-  <p class="new">Run compaction and data prewarm through SQL with typed job handles that you can track.</p>
-  
-
-  </li>
-
-  <li data-kind="maintenance">
-    <div class="head">
-      <time datetime="2026-11-17T18:28:44+00:00">2026-11-17</time>
-      <a class="project" href="projects/fastapi.html">fastapi</a>
-      <a class="version" href="releases/2026-11-17/fastapi_18_28.html">0.163.2</a>
-      <span class="kind kind-maintenance">maintenance</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-17T15:43:51+00:00">2026-11-17</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-17/lancedb_15_43.html">v0.42.0-beta.19</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Row failure recovery APIs for functions were added as a breaking change; the notes give no details, so check your function code.</p>
-  <p class="new">Expose inspection of the Function worker stack so you can see what function workers are doing.</p>
-  
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-17T15:31:02+00:00">2026-11-17</time>
-      <a class="project" href="projects/narwhals.html">narwhals</a>
-      <a class="version" href="releases/2026-11-17/narwhals_15_31.html">v2.29.0</a>
-      <span class="kind kind-breaking">breaking</span>
-      <a class="poem-link" href="releases/2026-11-17/narwhals_15_31.html#poems">poem</a>
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Built-in Dask support moved to the narwhals-dask plugin and is deprecated; install the plugin to keep using Dask.</p>
-  <p class="new">Use the new Map datatype, which supports a get operation for looking up values by key.</p>
-  
-
-  </li>
-
-  <li data-kind="feature">
-    <div class="head">
-      <time datetime="2026-11-17T09:57:55+00:00">2026-11-17</time>
-      <a class="project" href="projects/uv.html">uv</a>
-      <a class="version" href="releases/2026-11-17/uv_09_57.html">0.13.9</a>
-      <span class="kind kind-feature">feature</span>
-      
-    </div>
-    
-  
-  <p class="new">Use PEP 832 .venv redirect files for project environments, available as a preview feature.</p>
-  
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-17T09:46:22+00:00">2026-11-17</time>
-      <a class="project" href="projects/ty.html">ty</a>
-      <a class="version" href="releases/2026-11-17/ty_09_46.html">0.0.105</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Some diagnostics moved to new rules, so update any ignore or severity settings for import-not-found, dataclass post-init, or TypeVar constraints.</p>
-  <p class="new">Update imports automatically when renaming Python package folders in the language server.</p>
-  
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-17T09:43:22+00:00">2026-11-17</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-17/lancedb_09_43.html">v0.42.0-beta.18</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Function terminal results now expose a descriptor refresh plan and Python Function globals are captured differently; check code relying on the old behavior.</p>
-  <p class="new">Capture Arrow and structured Function globals in Python functions so they can be used inside those functions.</p>
   
 
   </li>

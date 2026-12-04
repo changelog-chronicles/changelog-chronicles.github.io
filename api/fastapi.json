@@ -3,6 +3,16 @@
   "github": "https://github.com/fastapi/fastapi",
   "releases": [
     {
+      "version": "0.165.1",
+      "tag": "0.165.1",
+      "date": "2026-12-03T13:10:50+00:00",
+      "kind": "fix",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/fastapi/fastapi/releases/tag/0.165.1",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.165.0",
       "tag": "0.165.0",
       "date": "2026-11-18T19:14:20+00:00",

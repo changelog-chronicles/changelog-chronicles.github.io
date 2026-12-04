@@ -3,6 +3,16 @@
   "github": "https://github.com/astral-sh/ty",
   "releases": [
     {
+      "version": "1.1.0",
+      "tag": "1.1.0",
+      "date": "2026-12-03T11:12:22+00:00",
+      "kind": "feature",
+      "new": "Offer completions for generated attributes and methods on Django model classes and instances in the language server.",
+      "breaking": "",
+      "link": "https://github.com/astral-sh/ty/releases/tag/1.1.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "1.0.0",
       "tag": "1.0.0",
       "date": "2026-12-01T16:48:40+00:00",

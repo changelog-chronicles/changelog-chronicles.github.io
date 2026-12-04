@@ -30,7 +30,7 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">10</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">12</span></button>
 
   <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">3</span></button>
 
@@ -41,6 +41,36 @@
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T17:34:08+00:00">2026-12-03</time>
+      
+      <a class="version" href="../releases/2026-12-03/lancedb_17_34.html">v0.43.0-beta.3</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> The release notes list the Python Function input Storage Integration bindings change as breaking without details; check code that uses those function inputs.</p>
+  <p class="new">Expose Function input Storage Integration bindings in the Python API.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T09:33:15+00:00">2026-12-03</time>
+      
+      <a class="version" href="../releases/2026-12-03/lancedb_09_33.html">v0.43.0-beta.2</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Merge insert was reworked to be Scannable-based with spill support, so check any merge insert code against the new behavior.</p>
+  <p class="new">Stream query results with an optional total hit count instead of waiting for the full result set.</p>
+  
+
+  </li>
 
   <li data-kind="feature">
     <div class="head">

@@ -30,7 +30,7 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">2</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">4</span></button>
 
   <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">2</span></button>
 
@@ -39,6 +39,36 @@
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T09:55:57+00:00">2026-12-03</time>
+      
+      <a class="version" href="../releases/2026-12-03/dbt_09_55.html">v2.0.15</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> state:modified and state:modified.macros now also select models when only a dispatched macro implementation changes, so CI selections may grow; review them.</p>
+  <p class="new">Allow empty or omitted artifact source account lists to include all accounts in the selected deployment.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T08:14:47+00:00">2026-12-03</time>
+      
+      <a class="version" href="../releases/2026-12-03/dbt_08_14.html">v2.0.15-test-pypi</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Secrets from DBT_ENV_SECRET_ variables are now masked as ***** in all command output and telemetry; update anything that parsed or relied on those values.</p>
+  <p class="new">Include all accounts in the selected deployment by leaving the artifact source account list empty or omitted.</p>
+  
+
+  </li>
 
   <li data-kind="fix">
     <div class="head">
