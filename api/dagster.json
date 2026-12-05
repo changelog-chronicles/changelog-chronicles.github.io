@@ -3,6 +3,16 @@
   "github": "https://github.com/dagster-io/dagster",
   "releases": [
     {
+      "version": "1.13.32",
+      "tag": "1.13.32",
+      "date": "2026-12-04T20:32:34+00:00",
+      "kind": "breaking",
+      "new": "Select the dbt binary used for project preparation and execution with the new dbt_executable setting on DbtProject.",
+      "breaking": "SSHResource now verifies host keys by default; add hosts to known_hosts or set no_host_key_check=True to keep the old behavior.",
+      "link": "https://github.com/dagster-io/dagster/releases/tag/1.13.32",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "1.13.31",
       "tag": "1.13.31",
       "date": "2026-11-19T22:35:08+00:00",

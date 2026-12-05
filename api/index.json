@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:01:04+00:00",
+  "updated": "2026-12-05T02:00:50+00:00",
   "packages": [
     {
       "package": "altair",
@@ -11,9 +11,9 @@
     {
       "package": "dagster",
       "url": "api/dagster.json",
-      "latest_version": "1.13.31",
-      "latest_date": "2026-11-19T22:35:08+00:00",
-      "updated": "2026-11-20T02:01:39+00:00"
+      "latest_version": "1.13.32",
+      "latest_date": "2026-12-04T20:32:34+00:00",
+      "updated": "2026-12-05T02:00:48+00:00"
     },
     {
       "package": "dbt-core",
@@ -172,9 +172,9 @@
     {
       "package": "uv",
       "url": "api/uv.json",
-      "latest_version": "0.13.12",
-      "latest_date": "2026-12-01T22:25:48+00:00",
-      "updated": "2026-12-02T02:01:02+00:00"
+      "latest_version": "0.13.13",
+      "latest_date": "2026-12-04T15:28:05+00:00",
+      "updated": "2026-12-05T02:00:50+00:00"
     }
   ]
 }

@@ -30,13 +30,28 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">8</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">9</span></button>
 
   <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">3</span></button>
 
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-04T20:32:34+00:00">2026-12-04</time>
+      
+      <a class="version" href="../releases/2026-12-04/dagster_20_32.html">1.13.32</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> SSHResource now verifies host keys by default; add hosts to known_hosts or set no_host_key_check=True to keep the old behavior.</p>
+  <p class="new">Select the dbt binary used for project preparation and execution with the new dbt_executable setting on DbtProject.</p>
+  
+
+  </li>
 
   <li data-kind="breaking">
     <div class="head">
