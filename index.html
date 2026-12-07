@@ -27,9 +27,9 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">25</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">26</span></button>
 
-  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">12</span></button>
+  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">11</span></button>
 
   <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">15</span></button>
 
@@ -38,6 +38,21 @@
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-06T16:05:22+00:00">2026-12-06</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-12-06/lancedb_16_05.html">v0.43.0-beta.4</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Remote clients no longer follow redirects to a different origin, so setups relying on cross-origin redirects must point at the final URL.</p>
+  <p class="new">Expose the BloomFilter scalar index in Python so you can create it on your tables.</p>
+  
+
+  </li>
 
   <li data-kind="fix">
     <div class="head">
@@ -920,21 +935,6 @@
     
   
   <p class="new">Apply an automatic fix for the runtime-string-union rule (TC010) in preview mode.</p>
-  
-
-  </li>
-
-  <li data-kind="feature">
-    <div class="head">
-      <time datetime="2026-11-18T21:09:02+00:00">2026-11-18</time>
-      <a class="project" href="projects/ty.html">ty</a>
-      <a class="version" href="releases/2026-11-18/ty_21_09.html">0.0.107</a>
-      <span class="kind kind-feature">feature</span>
-      
-    </div>
-    
-  
-  <p class="new">Show progress and handle Ctrl-C during the initial file indexing in the language server preview.</p>
   
 
   </li>
