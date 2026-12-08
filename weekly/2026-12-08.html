@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Betas, Stubs, and Secrets Wearing Stars · Changelog Chronicles</title>
+    <link rel="stylesheet" href="../style.css">
+    
+    <meta property="og:title" content="Betas, Stubs, and Secrets Wearing Stars">
+    <meta property="og:image" content="https://changelog-chronicles.github.io/weekly/2026-12-08.webp">
+
+</head>
+<body>
+    <header>
+        <a class="site" href="../index.html">Changelog Chronicles</a>
+        <span class="tagline">what's new in Python packages, one sentence per release</span>
+        <nav class="pages">
+            <a href="../index.html">releases</a>
+            <a href="../poems.html">poems</a>
+            <a href="../about.html">about</a>
+        </nav>
+    </header>
+    <main>
+<h1>Betas, Stubs, and Secrets Wearing Stars</h1>
+<p class="meta">Weekly poem of 2026-12-08 · <a href="../poems.html">all weeks</a></p>
+<div class="week-body with-plate">
+<div class="poems">
+
+  <figure class="poem">
+    
+    <pre><strong>LanceDB</strong>&#39;s beta ran from zero to five,
+With rows that now come singly alive.
+Permutation&#39;s getitem gives one row, not more,
+And SQL descriptions ask JSON, so check what you parse for.
+
+Merge insert got rebuilt, with spill in its heart,
+So test your old upserts before they depart.
+Remote clients won&#39;t follow a redirect that strays
+To a different origin, so use the final URL these days.
+
+You can check out a table at a timestamp now,
+And embeddings are batched, retried, and parallel somehow.
+BloomFilter&#39;s in Python, and streams show total hits,
+While Function inputs, flagged breaking, need a look so nothing splits.
+
+Then <strong>ty</strong> hit one point oh, with a policy to match:
+Patches fix bugs, minors may add errors to catch.
+Version 1.3 wants django-stubs, 6.1.3 or higher,
+So swap out django-types, or inference will tire.
+
+For <strong>dbt</strong>, Fusion 2.0.15 hides each secret in stars,
+So log parsers that read them will notice the bars.
+And state:modified now sees dispatch macros change,
+So your CI selection may grow, rearrange.
+
+Core 1.12.8 taught the schema some configs,
+So validation stays calm. Now go ship, my dear gents!</pre>
+    <figcaption>weekly-v1.sonnet-5-5.medium</figcaption>
+  </figure>
+
+</div>
+
+<figure class="plate">
+  <img src="2026-12-08.webp" alt="a common starling (Sturnus vulgaris), side view, perched, speckled plumage with pale star-like spots, glossy dark iridescent feathers, slender pointed yellow bill" width="512" height="512">
+  <figcaption>Its plumage is spangled with little stars, echoing secrets masked in stars, and starlings flock and mimic like chained, parsed log output.</figcaption>
+</figure>
+
+</div>
+<h2>The releases</h2>
+
+
+
+<div class="filters" hidden>
+
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">7</span></button>
+
+  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">4</span></button>
+
+  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">2</span></button>
+
+</div>
+
+<ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-07T21:36:33+00:00">2026-12-07</time>
+      <a class="project" href="../projects/ty.html">ty</a>
+      <a class="version" href="../releases/2026-12-07/ty_21_36.html">1.3.0</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Django model inference now needs django-stubs 6.1.3 or later; replace django-types with it in the Python environment ty uses.</p>
+  <p class="new">Go to Definition and Find References now work for pytest fixtures declared with the pytest_asyncio fixture decorator.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-07T09:33:21+00:00">2026-12-07</time>
+      <a class="project" href="../projects/lancedb.html">lancedb</a>
+      <a class="version" href="../releases/2026-12-07/lancedb_09_33.html">v0.43.0-beta.5</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Embedding requests in the Python library are now batched, run in parallel, and retried automatically.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-06T16:05:22+00:00">2026-12-06</time>
+      <a class="project" href="../projects/lancedb.html">lancedb</a>
+      <a class="version" href="../releases/2026-12-06/lancedb_16_05.html">v0.43.0-beta.4</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Remote clients no longer follow redirects to a different origin, so setups relying on cross-origin redirects must point at the final URL.</p>
+  <p class="new">Expose the BloomFilter scalar index in Python so you can create it on your tables.</p>
+  
+
+  </li>
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-12-05T03:05:39+00:00">2026-12-05</time>
+      <a class="project" href="../projects/ty.html">ty</a>
+      <a class="version" href="../releases/2026-12-05/ty_03_05.html">1.2.0</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T17:34:08+00:00">2026-12-03</time>
+      <a class="project" href="../projects/lancedb.html">lancedb</a>
+      <a class="version" href="../releases/2026-12-03/lancedb_17_34.html">v0.43.0-beta.3</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> The release notes list the Python Function input Storage Integration bindings change as breaking without details; check code that uses those function inputs.</p>
+  <p class="new">Expose Function input Storage Integration bindings in the Python API.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-03T11:12:22+00:00">2026-12-03</time>
+      <a class="project" href="../projects/ty.html">ty</a>
+      <a class="version" href="../releases/2026-12-03/ty_11_12.html">1.1.0</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Offer completions for generated attributes and methods on Django model classes and instances in the language server.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T09:55:57+00:00">2026-12-03</time>
+      <a class="project" href="../projects/dbt.html">dbt</a>
+      <a class="version" href="../releases/2026-12-03/dbt_09_55.html">v2.0.15</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> state:modified and state:modified.macros now also select models when only a dispatched macro implementation changes, so CI selections may grow; review them.</p>
+  <p class="new">Allow empty or omitted artifact source account lists to include all accounts in the selected deployment.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T09:33:15+00:00">2026-12-03</time>
+      <a class="project" href="../projects/lancedb.html">lancedb</a>
+      <a class="version" href="../releases/2026-12-03/lancedb_09_33.html">v0.43.0-beta.2</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Merge insert was reworked to be Scannable-based with spill support, so check any merge insert code against the new behavior.</p>
+  <p class="new">Stream query results with an optional total hit count instead of waiting for the full result set.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-03T08:14:47+00:00">2026-12-03</time>
+      <a class="project" href="../projects/dbt.html">dbt</a>
+      <a class="version" href="../releases/2026-12-03/dbt_08_14.html">v2.0.15-test-pypi</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Secrets from DBT_ENV_SECRET_ variables are now masked as ***** in all command output and telemetry; update anything that parsed or relied on those values.</p>
+  <p class="new">Include all accounts in the selected deployment by leaving the artifact source account list empty or omitted.</p>
+  
+
+  </li>
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-12-02T09:30:41+00:00">2026-12-02</time>
+      <a class="project" href="../projects/dbt.html">dbt</a>
+      <a class="version" href="../releases/2026-12-02/dbt_09_30.html">v1.12.8</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-02T08:02:13+00:00">2026-12-02</time>
+      <a class="project" href="../projects/lancedb.html">lancedb</a>
+      <a class="version" href="../releases/2026-12-02/lancedb_08_02.html">v0.43.0-beta.1</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Track index build progress in Rust by passing progress callbacks to create_index.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-01T16:48:40+00:00">2026-12-01</time>
+      <a class="project" href="../projects/ty.html">ty</a>
+      <a class="version" href="../releases/2026-12-01/ty_16_48.html">1.0.0</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Run ty as a production-ready type checker with a stable 1.0 release and a versioning policy.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-01T13:23:38+00:00">2026-12-01</time>
+      <a class="project" href="../projects/lancedb.html">lancedb</a>
+      <a class="version" href="../releases/2026-12-01/lancedb_13_23.html">v0.43.0-beta.0</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Permutation.__getitem__ now returns a single row, and SQL descriptions for views, functions and secrets now request JSON; update code that parses these.</p>
+  <p class="new">Add support for checking out a table at a specific timestamp in Python.</p>
+  
+
+  </li>
+
+</ol>
+
+</main>
+    <footer>
+        Briefs and poems are written by Claude from the release notes; the release
+        notes are the source of truth. Data for agents: <a href="../llms.txt">llms.txt</a>.
+        Missing a library? <a href="https://github.com/changelog-chronicles/project-list">Suggest it by pull request</a>.
+    </footer>
+    <script src="../filter.js" defer></script>
+</body>
+</html>
