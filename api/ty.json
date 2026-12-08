@@ -3,6 +3,16 @@
   "github": "https://github.com/astral-sh/ty",
   "releases": [
     {
+      "version": "1.3.0",
+      "tag": "1.3.0",
+      "date": "2026-12-07T21:36:33+00:00",
+      "kind": "breaking",
+      "new": "Go to Definition and Find References now work for pytest fixtures declared with the pytest_asyncio fixture decorator.",
+      "breaking": "Django model inference now needs django-stubs 6.1.3 or later; replace django-types with it in the Python environment ty uses.",
+      "link": "https://github.com/astral-sh/ty/releases/tag/1.3.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "1.2.0",
       "tag": "1.2.0",
       "date": "2026-12-05T03:05:39+00:00",
