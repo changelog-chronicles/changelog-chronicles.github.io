@@ -30,13 +30,28 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">4</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">5</span></button>
 
   <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">2</span></button>
 
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-08T16:40:22+00:00">2026-12-08</time>
+      
+      <a class="version" href="../releases/2026-12-08/narwhals_16_40.html">v2.31.0</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Python 3.10 is no longer supported, so upgrade to Python 3.11 or newer before installing this version.</p>
+  <p class="new">Run rank with the average method on PyArrow dataframes, matching what other backends already offered.</p>
+  
+
+  </li>
 
   <li data-kind="breaking">
     <div class="head">

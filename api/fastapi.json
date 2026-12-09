@@ -3,6 +3,16 @@
   "github": "https://github.com/fastapi/fastapi",
   "releases": [
     {
+      "version": "0.166.0",
+      "tag": "0.166.0",
+      "date": "2026-12-09T00:19:57+00:00",
+      "kind": "feature",
+      "new": "Declare dependencies that run once for the application's lifespan instead of on every request.",
+      "breaking": "",
+      "link": "https://github.com/fastapi/fastapi/releases/tag/0.166.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.165.2",
       "tag": "0.165.2",
       "date": "2026-12-05T12:53:02+00:00",
