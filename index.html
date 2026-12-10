@@ -27,17 +27,77 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">25</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">26</span></button>
 
-  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">12</span></button>
+  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">13</span></button>
 
-  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">15</span></button>
+  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">14</span></button>
 
-  <button type="button" class="kind kind-maintenance" data-kind="maintenance" aria-pressed="false">maintenance <span class="count">8</span></button>
+  <button type="button" class="kind kind-maintenance" data-kind="maintenance" aria-pressed="false">maintenance <span class="count">7</span></button>
 
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-09T22:45:55+00:00">2026-12-09</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-12-09/lancedb_22_45.html">v0.43.0-beta.9</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Embedding settings with hardcoded credentials, including nested ones, are now rejected in Python; load credentials from environment variables or a secrets source instead.</p>
+  <p class="new">Set memory limits for local scans on Python and Rust queries.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-09T15:35:20+00:00">2026-12-09</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-12-09/lancedb_15_35.html">v0.43.0-beta.8</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Register extra table storage prefixes on a database with add_bases, and list them with list_bases.</p>
+  
+
+  </li>
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-12-09T10:45:28+00:00">2026-12-09</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-12-09/lancedb_10_45.html">v0.43.0-beta.7</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-09T09:18:36+00:00">2026-12-09</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-12-09/lancedb_09_18.html">v0.43.0-beta.6</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Python search query builder return types changed to be preserved; check code or type annotations that relied on the old builder types.</p>
+  <p class="new">Support set and frozenset fields in LanceModel schemas for Python users.</p>
+  
+
+  </li>
 
   <li data-kind="feature">
     <div class="head">
@@ -870,66 +930,6 @@
       <a class="project" href="projects/lancedb.html">lancedb</a>
       <a class="version" href="releases/2026-11-23/lancedb_07_01.html">v0.42.0-beta.26</a>
       <span class="kind kind-fix">fix</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
-
-  </li>
-
-  <li data-kind="fix">
-    <div class="head">
-      <time datetime="2026-11-23T03:35:20+00:00">2026-11-23</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-23/lancedb_03_35.html">v0.42.0-beta.25</a>
-      <span class="kind kind-fix">fix</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
-
-  </li>
-
-  <li data-kind="fix">
-    <div class="head">
-      <time datetime="2026-11-22T22:07:09+00:00">2026-11-22</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-22/lancedb_22_07.html">v0.42.0-beta.24</a>
-      <span class="kind kind-fix">fix</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-22T20:40:30+00:00">2026-11-22</time>
-      <a class="project" href="projects/ty.html">ty</a>
-      <a class="version" href="releases/2026-11-22/ty_20_40.html">0.0.108</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> The mismatched-type-name rule is replaced by eight rules; update configuration, CLI flags and suppression comments to use the rule for each constructor.</p>
-  <p class="new">Recognize TypeVar, ParamSpec, NewType and similar definitions whose names are only known at runtime, warning that the name cannot be verified.</p>
-  
-
-  </li>
-
-  <li data-kind="maintenance">
-    <div class="head">
-      <time datetime="2026-11-22T19:44:21+00:00">2026-11-22</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-22/lancedb_19_44.html">v0.42.0-beta.23</a>
-      <span class="kind kind-maintenance">maintenance</span>
       
     </div>
     
