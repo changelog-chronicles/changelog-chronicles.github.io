@@ -30,13 +30,28 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">3</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">4</span></button>
 
   <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">6</span></button>
 
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-10T15:16:26+00:00">2026-12-10</time>
+      
+      <a class="version" href="../releases/2026-12-10/uv_15_16.html">0.13.14</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Scripts checking uv exit codes may see changes, as many failures now exit with 1 or 2; update any checks on specific codes.</p>
+  <p class="new">Generate and upload PyPI publish attestations during trusted publishing, using the new pypi-attestations preview feature.</p>
+  
+
+  </li>
 
   <li data-kind="feature">
     <div class="head">

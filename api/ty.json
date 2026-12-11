@@ -3,6 +3,16 @@
   "github": "https://github.com/astral-sh/ty",
   "releases": [
     {
+      "version": "1.4.0",
+      "tag": "1.4.0",
+      "date": "2026-12-10T21:27:37+00:00",
+      "kind": "breaking",
+      "new": "Infer the module returned by pytest.importorskip when given a string literal name, enabling attribute checks on it.",
+      "breaking": "The uv integration now requires uv 0.13.2 or newer, so upgrade uv if you use it with projects or PEP 723 scripts.",
+      "link": "https://github.com/astral-sh/ty/releases/tag/1.4.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "1.3.0",
       "tag": "1.3.0",
       "date": "2026-12-07T21:36:33+00:00",

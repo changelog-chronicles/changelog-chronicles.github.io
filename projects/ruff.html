@@ -30,6 +30,8 @@
 
 <div class="filters" hidden>
 
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">1</span></button>
+
   <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">5</span></button>
 
   <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">1</span></button>
@@ -37,6 +39,21 @@
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-10T16:25:04+00:00">2026-12-10</time>
+      
+      <a class="version" href="../releases/2026-12-10/ruff_16_25.html">0.17.7</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Lint rule names were renamed (196 rules, e.g. unused-noqa is now unused-suppression-comment); update any config or tooling that references old names.</p>
+  <p class="new">Configure Ruff per script using PEP 723 inline script metadata, available as a preview feature.</p>
+  
+
+  </li>
 
   <li data-kind="feature">
     <div class="head">

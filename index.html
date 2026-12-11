@@ -27,17 +27,92 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">26</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">28</span></button>
 
-  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">13</span></button>
+  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">14</span></button>
 
-  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">14</span></button>
+  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">13</span></button>
 
-  <button type="button" class="kind kind-maintenance" data-kind="maintenance" aria-pressed="false">maintenance <span class="count">7</span></button>
+  <button type="button" class="kind kind-maintenance" data-kind="maintenance" aria-pressed="false">maintenance <span class="count">5</span></button>
 
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-10T21:27:37+00:00">2026-12-10</time>
+      <a class="project" href="projects/ty.html">ty</a>
+      <a class="version" href="releases/2026-12-10/ty_21_27.html">1.4.0</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> The uv integration now requires uv 0.13.2 or newer, so upgrade uv if you use it with projects or PEP 723 scripts.</p>
+  <p class="new">Infer the module returned by pytest.importorskip when given a string literal name, enabling attribute checks on it.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-10T18:06:57+00:00">2026-12-10</time>
+      <a class="project" href="projects/fastapi.html">fastapi</a>
+      <a class="version" href="releases/2026-12-10/fastapi_18_06.html">0.167.0</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Use Annotated dependencies inside the dependencies list of path operations and routers.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-10T17:41:41+00:00">2026-12-10</time>
+      <a class="project" href="projects/dagster.html">dagster</a>
+      <a class="version" href="releases/2026-12-10/dagster_17_41.html">1.13.33</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> dbt selection helpers now raise a descriptive error instead of StopIteration when no nodes match; update any code catching StopIteration.</p>
+  <p class="new">List components from dagster-census, databricks, omni, polytomic, sigma and tableau with the dg list components command.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-10T16:25:04+00:00">2026-12-10</time>
+      <a class="project" href="projects/ruff.html">ruff</a>
+      <a class="version" href="releases/2026-12-10/ruff_16_25.html">0.17.7</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Lint rule names were renamed (196 rules, e.g. unused-noqa is now unused-suppression-comment); update any config or tooling that references old names.</p>
+  <p class="new">Configure Ruff per script using PEP 723 inline script metadata, available as a preview feature.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-10T15:16:26+00:00">2026-12-10</time>
+      <a class="project" href="projects/uv.html">uv</a>
+      <a class="version" href="releases/2026-12-10/uv_15_16.html">0.13.14</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Scripts checking uv exit codes may see changes, as many failures now exit with 1 or 2; update any checks on specific codes.</p>
+  <p class="new">Generate and upload PyPI publish attestations during trusted publishing, using the new pypi-attestations preview feature.</p>
+  
+
+  </li>
 
   <li data-kind="breaking">
     <div class="head">
@@ -861,81 +936,6 @@
   <p class="breaking"><strong>Breaking:</strong> Expr.str.find and find_many now return character offsets instead of byte offsets; update any code that uses those positions as byte indexes.</p>
   <p class="new">Run joins that exceed memory out-of-core, so large joins no longer need all data held in RAM.</p>
   
-
-  </li>
-
-  <li data-kind="maintenance">
-    <div class="head">
-      <time datetime="2026-11-24T12:38:10+00:00">2026-11-24</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-24/lancedb_12_38.html">v0.42.0-beta.29</a>
-      <span class="kind kind-maintenance">maintenance</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
-
-  </li>
-
-  <li data-kind="maintenance">
-    <div class="head">
-      <time datetime="2026-11-24T10:07:19+00:00">2026-11-24</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-24/lancedb_10_07.html">v0.42.0-beta.28</a>
-      <span class="kind kind-maintenance">maintenance</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-24T07:59:50+00:00">2026-11-24</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-24/lancedb_07_59.html">v0.42.0-beta.27</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Python Function streaming Blob output declaration changed in a breaking way; the notes give no details, so review your Function definitions.</p>
-  <p class="new">Authenticate to Azure storage using a storage account access key in the SDKs.</p>
-  
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-23T21:58:34+00:00">2026-11-23</time>
-      <a class="project" href="projects/ty.html">ty</a>
-      <a class="version" href="releases/2026-11-23/ty_21_58.html">0.0.109</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> The unknown-rule ignore diagnostic is renamed unknown-rule-in-ignore-comment; the old name remains an alias, so update configuration and ignore comments to the new name.</p>
-  <p class="new">Infer enum.auto() values from preceding members in both class-based and functional enums.</p>
-  
-
-  </li>
-
-  <li data-kind="fix">
-    <div class="head">
-      <time datetime="2026-11-23T07:01:51+00:00">2026-11-23</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-23/lancedb_07_01.html">v0.42.0-beta.26</a>
-      <span class="kind kind-fix">fix</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
 
   </li>
 

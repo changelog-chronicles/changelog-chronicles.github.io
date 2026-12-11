@@ -3,6 +3,16 @@
   "github": "https://github.com/astral-sh/uv",
   "releases": [
     {
+      "version": "0.13.14",
+      "tag": "0.13.14",
+      "date": "2026-12-10T15:16:26+00:00",
+      "kind": "breaking",
+      "new": "Generate and upload PyPI publish attestations during trusted publishing, using the new pypi-attestations preview feature.",
+      "breaking": "Scripts checking uv exit codes may see changes, as many failures now exit with 1 or 2; update any checks on specific codes.",
+      "link": "https://github.com/astral-sh/uv/releases/tag/0.13.14",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.13.13",
       "tag": "0.13.13",
       "date": "2026-12-04T15:28:05+00:00",
