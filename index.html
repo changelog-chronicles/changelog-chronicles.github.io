@@ -27,9 +27,9 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">28</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">27</span></button>
 
-  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">14</span></button>
+  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">15</span></button>
 
   <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">13</span></button>
 
@@ -38,6 +38,36 @@
 </div>
 
 <ol class="releases">
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-11T22:44:55+00:00">2026-12-11</time>
+      <a class="project" href="projects/fastapi.html">fastapi</a>
+      <a class="version" href="releases/2026-12-11/fastapi_22_44.html">0.168.0</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Use dependencies decorated with contextmanager or asynccontextmanager directly in FastAPI dependency declarations.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-11T09:43:40+00:00">2026-12-11</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-12-11/lancedb_09_43.html">v0.43.0-beta.10</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Node.js embedding options restored from table metadata are now gated, so tables relying on automatic restoration may need explicit configuration.</p>
+  <p class="new">Paginate query results with a new cursor pagination API available in the Rust, Python and TypeScript SDKs.</p>
+  
+
+  </li>
 
   <li data-kind="breaking">
     <div class="head">
@@ -905,36 +935,6 @@
     
   
   <p class="new">Use proxy package indexes in preview while keeping lockfiles portable to their upstream indexes through reversible artifact URLs.</p>
-  
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-24T18:43:05+00:00">2026-11-24</time>
-      <a class="project" href="projects/plotly.html">plotly</a>
-      <a class="version" href="releases/2026-11-24/plotly_18_43.html">v7.2.0rc0</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Python 3.8 and 3.9 are no longer supported; upgrade to Python 3.10 or later before installing this version.</p>
-  <p class="new">Convert matplotlib reference lines like axhline and axvline into Plotly layout shapes when using mpl_to_plotly.</p>
-  
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-24T18:19:22+00:00">2026-11-24</time>
-      <a class="project" href="projects/polars.html">polars</a>
-      <a class="version" href="releases/2026-11-24/polars_18_19.html">py-2.2.0</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Expr.str.find and find_many now return character offsets instead of byte offsets; update any code that uses those positions as byte indexes.</p>
-  <p class="new">Run joins that exceed memory out-of-core, so large joins no longer need all data held in RAM.</p>
   
 
   </li>

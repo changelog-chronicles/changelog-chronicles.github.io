@@ -30,7 +30,7 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">15</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">16</span></button>
 
   <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">5</span></button>
 
@@ -41,6 +41,21 @@
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-11T09:43:40+00:00">2026-12-11</time>
+      
+      <a class="version" href="../releases/2026-12-11/lancedb_09_43.html">v0.43.0-beta.10</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Node.js embedding options restored from table metadata are now gated, so tables relying on automatic restoration may need explicit configuration.</p>
+  <p class="new">Paginate query results with a new cursor pagination API available in the Rust, Python and TypeScript SDKs.</p>
+  
+
+  </li>
 
   <li data-kind="breaking">
     <div class="head">
