@@ -3,6 +3,26 @@
   "github": "https://github.com/astral-sh/uv",
   "releases": [
     {
+      "version": "0.13.17",
+      "tag": "0.13.17",
+      "date": "2026-12-16T21:39:26+00:00",
+      "kind": "feature",
+      "new": "Choose bundled TLS roots, system TLS roots, or both for secure connections using a new command-line option.",
+      "breaking": "",
+      "link": "https://github.com/astral-sh/uv/releases/tag/0.13.17",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
+      "version": "0.13.16",
+      "tag": "0.13.16",
+      "date": "2026-12-16T03:51:36+00:00",
+      "kind": "feature",
+      "new": "Install wheels that lack a RECORD file, because uv now generates one from the extracted files.",
+      "breaking": "",
+      "link": "https://github.com/astral-sh/uv/releases/tag/0.13.16",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.13.15",
       "tag": "0.13.15",
       "date": "2026-12-12T10:36:16+00:00",

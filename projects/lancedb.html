@@ -30,7 +30,7 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">16</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">19</span></button>
 
   <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">5</span></button>
 
@@ -41,6 +41,51 @@
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-16T23:13:52+00:00">2026-12-16</time>
+      
+      <a class="version" href="../releases/2026-12-16/lancedb_23_13.html">v0.43.0-beta.13</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Python Function constructor arguments are now bound to a Function version, so code that created or registered functions may need updating.</p>
+  <p class="new">Set max_concurrency when generating AssetFeed embeddings in Python to control how many requests run at once.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-16T18:53:29+00:00">2026-12-16</time>
+      
+      <a class="version" href="../releases/2026-12-16/lancedb_18_53.html">v0.43.0-beta.12</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Function value producers are now looked up by stable row ID, so code relying on the previous lookup behavior must be updated.</p>
+  <p class="new">Look up Function value producers by stable row ID instead of by position.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-16T18:19:47+00:00">2026-12-16</time>
+      
+      <a class="version" href="../releases/2026-12-16/lancedb_18_19.html">v0.43.0-beta.11</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Invalid inputs that were previously accepted, such as boolean limits, null row IDs and bad embedding counts, now raise errors; fix the calling code.</p>
+  <p class="new">Add several kinds of columns to a table in a single add_columns call.</p>
+  
+
+  </li>
 
   <li data-kind="breaking">
     <div class="head">
