@@ -3,6 +3,16 @@
   "github": "https://github.com/astral-sh/ty",
   "releases": [
     {
+      "version": "1.5.0",
+      "tag": "1.5.0",
+      "date": "2026-12-17T10:21:31+00:00",
+      "kind": "feature",
+      "new": "Enable the opt-in non-exhaustive-match rule to flag match statements that can leave values unhandled.",
+      "breaking": "",
+      "link": "https://github.com/astral-sh/ty/releases/tag/1.5.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "1.4.0",
       "tag": "1.4.0",
       "date": "2026-12-10T21:27:37+00:00",

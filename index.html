@@ -27,17 +27,122 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">27</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">26</span></button>
 
-  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">16</span></button>
+  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">19</span></button>
 
-  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">10</span></button>
+  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">11</span></button>
 
-  <button type="button" class="kind kind-maintenance" data-kind="maintenance" aria-pressed="false">maintenance <span class="count">7</span></button>
+  <button type="button" class="kind kind-maintenance" data-kind="maintenance" aria-pressed="false">maintenance <span class="count">4</span></button>
 
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-17T22:59:47+00:00">2026-12-17</time>
+      <a class="project" href="projects/uv.html">uv</a>
+      <a class="version" href="releases/2026-12-17/uv_22_59.html">0.14.0</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> On macOS and Windows uv now trusts system certificates, so HTTPS may fail; set the TLS CA store to bundled to restore old behavior.</p>
+  <p class="new">Save disk space with a content-addressed cache that stores one copy of identical wheels across indexes.</p>
+  
+
+  </li>
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-12-17T21:43:36+00:00">2026-12-17</time>
+      <a class="project" href="projects/fastapi.html">fastapi</a>
+      <a class="version" href="releases/2026-12-17/fastapi_21_43.html">0.168.3</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-17T17:08:56+00:00">2026-12-17</time>
+      <a class="project" href="projects/ruff.html">ruff</a>
+      <a class="version" href="releases/2026-12-17/ruff_17_08.html">0.17.8</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Preview mode now enables 24 more rules by default and disables 8, so selecting by category changes results; adjust your select and ignore settings.</p>
+  
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-17T15:17:02+00:00">2026-12-17</time>
+      <a class="project" href="projects/fastapi.html">fastapi</a>
+      <a class="version" href="releases/2026-12-17/fastapi_15_17.html">0.168.2</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Get FastAPI Cloud and Pydantic skills included in the official FastAPI skill for coding agents when available.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-17T10:21:31+00:00">2026-12-17</time>
+      <a class="project" href="projects/ty.html">ty</a>
+      <a class="version" href="releases/2026-12-17/ty_10_21.html">1.5.0</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Enable the opt-in non-exhaustive-match rule to flag match statements that can leave values unhandled.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-17T06:22:45+00:00">2026-12-17</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-12-17/lancedb_06_22.html">v0.43.0-beta.15</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Expose row version columns in DataFusion tables, so queries can read each row&#39;s version information.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-17T05:00:00+00:00">2026-12-17</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-12-17/lancedb_05_00.html">v0.43.0-beta.14</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Set max_concurrency for Bedrock embeddings in the Python library to control how many requests run in parallel.</p>
+  
+
+  </li>
 
   <li data-kind="breaking">
     <div class="head">
@@ -825,111 +930,6 @@
       <a class="project" href="projects/ty.html">ty</a>
       <a class="version" href="releases/2026-11-30/ty_02_41.html">0.0.114</a>
       <span class="kind kind-fix">fix</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
-
-  </li>
-
-  <li data-kind="maintenance">
-    <div class="head">
-      <time datetime="2026-11-29T02:35:31+00:00">2026-11-29</time>
-      <a class="project" href="projects/ty.html">ty</a>
-      <a class="version" href="releases/2026-11-29/ty_02_35.html">0.0.113</a>
-      <span class="kind kind-maintenance">maintenance</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-27T10:20:16+00:00">2026-11-27</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-27/lancedb_10_20.html">v0.42.0-beta.38</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Merge inserts on version-pinned tables are now rejected, so check out the latest version before running merge inserts.</p>
-  <p class="new">Pass Expr values to select() in the Node SDK to build column selections.</p>
-  
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-27T04:16:04+00:00">2026-11-27</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-27/lancedb_04_16.html">v0.42.0-beta.37</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Descriptions of views, materialized views, functions, secrets and storage integrations are now requested as JSON, so code parsing the old output format must be updated.</p>
-  <p class="new">Open blob descriptors that carry their source in the Node.js client.</p>
-  
-
-  </li>
-
-  <li data-kind="feature">
-    <div class="head">
-      <time datetime="2026-11-26T16:24:29+00:00">2026-11-26</time>
-      <a class="project" href="projects/ty.html">ty</a>
-      <a class="version" href="releases/2026-11-26/ty_16_24.html">0.0.112</a>
-      <span class="kind kind-feature">feature</span>
-      
-    </div>
-    
-  
-  <p class="new">Use the input type of an attrs converter method when checking generated constructor arguments and field assignments.</p>
-  
-
-  </li>
-
-  <li data-kind="maintenance">
-    <div class="head">
-      <time datetime="2026-11-26T15:47:47+00:00">2026-11-26</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-26/lancedb_15_47.html">v0.42.0-beta.36</a>
-      <span class="kind kind-maintenance">maintenance</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-11-26T15:14:12+00:00">2026-11-26</time>
-      <a class="project" href="projects/httpx.html">httpx</a>
-      <a class="version" href="releases/2026-11-26/httpx_15_14.html">0.29.0</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Python 3.9 and older are no longer supported; upgrade to Python 3.10 or newer before installing this release.</p>
-  <p class="new">Use FunctionAuth directly, since it is now exposed from the public API.</p>
-  
-
-  </li>
-
-  <li data-kind="maintenance">
-    <div class="head">
-      <time datetime="2026-11-26T11:26:02+00:00">2026-11-26</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-11-26/lancedb_11_26.html">v0.42.0-beta.35</a>
-      <span class="kind kind-maintenance">maintenance</span>
       
     </div>
     

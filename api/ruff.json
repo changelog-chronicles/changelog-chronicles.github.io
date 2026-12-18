@@ -3,6 +3,16 @@
   "github": "https://github.com/astral-sh/ruff",
   "releases": [
     {
+      "version": "0.17.8",
+      "tag": "0.17.8",
+      "date": "2026-12-17T17:08:56+00:00",
+      "kind": "breaking",
+      "new": "",
+      "breaking": "Preview mode now enables 24 more rules by default and disables 8, so selecting by category changes results; adjust your select and ignore settings.",
+      "link": "https://github.com/astral-sh/ruff/releases/tag/0.17.8",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.17.7",
       "tag": "0.17.7",
       "date": "2026-12-10T16:25:04+00:00",
