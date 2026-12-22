@@ -3,6 +3,16 @@
   "github": "https://github.com/apache/arrow",
   "releases": [
     {
+      "version": "27.0.0",
+      "tag": "apache-arrow-27.0.0",
+      "date": "2026-12-21T09:49:37+00:00",
+      "kind": "maintenance",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/apache/arrow/releases/tag/apache-arrow-27.0.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "26.0.1",
       "tag": "apache-arrow-26.0.1",
       "date": "2026-11-03T08:52:12+00:00",

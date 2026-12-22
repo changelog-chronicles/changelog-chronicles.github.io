@@ -30,7 +30,7 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">19</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">20</span></button>
 
   <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">7</span></button>
 
@@ -41,6 +41,21 @@
 </div>
 
 <ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-21T13:59:33+00:00">2026-12-21</time>
+      
+      <a class="version" href="../releases/2026-12-21/lancedb_13_59.html">v0.43.0-beta.16</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Python sync queries and PyarrowDatasetAdapter now keep empty select projections instead of ignoring them; remove empty select calls if you expected all columns.</p>
+  <p class="new">Add continuous stateless pagination for vector search queries.</p>
+  
+
+  </li>
 
   <li data-kind="feature">
     <div class="head">
