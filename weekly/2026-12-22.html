@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trust Stores, Tokens, and Tighter Checks · Changelog Chronicles</title>
+    <link rel="stylesheet" href="../style.css">
+    
+    <meta property="og:title" content="Trust Stores, Tokens, and Tighter Checks">
+    <meta property="og:image" content="https://changelog-chronicles.github.io/weekly/2026-12-22.webp">
+
+</head>
+<body>
+    <header>
+        <a class="site" href="../index.html">Changelog Chronicles</a>
+        <span class="tagline">what's new in Python packages, one sentence per release</span>
+        <nav class="pages">
+            <a href="../index.html">releases</a>
+            <a href="../poems.html">poems</a>
+            <a href="../about.html">about</a>
+        </nav>
+    </header>
+    <main>
+<h1>Trust Stores, Tokens, and Tighter Checks</h1>
+<p class="meta">Weekly poem of 2026-12-22 · <a href="../poems.html">all weeks</a></p>
+<div class="week-body with-plate">
+<div class="poems">
+
+  <figure class="poem">
+    
+    <pre><strong>Dagster</strong> shows when tokens were last used,
+so stale ones can be refused.
+Security fix: S3 URLs in logs,
+and orjson left the dependency bogs.
+Breaking: GraphQL partitions cap at ten thousand,
+so send smaller batches, a gentle shove, no louder.
+Helm&#39;s Redis jumped to seven-four,
+so delete the PVC before a rollback, for sure.
+
+<strong>uv</strong> went to 0.14 with a cache by content,
+so one wheel is stored, no copies spent.
+But duplicate wheel entries now get rejected,
+so rebuild the wheel, as expected.
+On macOS and Windows, system certs take the lead,
+so HTTPS may fail; set bundled TLS, indeed.
+
+<strong>LanceDB</strong>&#39;s beta ran from eleven to sixteen,
+with stricter inputs, the cleanest seen.
+Boolean limits and null row IDs now raise,
+and Function lookups use stable row IDs these days.
+Python Function args bind to a version too,
+and empty selects stay empty, so fix your queries, do.
+
+Three tools, one moral, short and neat:
+strict is safer, so check before you greet.</pre>
+    <figcaption>weekly-v1.sonnet-5-5.medium</figcaption>
+  </figure>
+
+</div>
+
+<figure class="plate">
+  <img src="2026-12-22.webp" alt="a European badger (Meles meles), side view, standing, walking pose, stocky body, bold black and white striped face, short strong legs with long digging claws" width="512" height="512">
+  <figcaption>A badger is a careful gatekeeper that keeps its set tidy, like stricter checks, single stored wheels and refused stale tokens.</figcaption>
+</figure>
+
+</div>
+<h2>The releases</h2>
+
+
+
+<div class="filters" hidden>
+
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">6</span></button>
+
+  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">5</span></button>
+
+</div>
+
+<ol class="releases">
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-21T13:59:33+00:00">2026-12-21</time>
+      <a class="project" href="../projects/lancedb.html">lancedb</a>
+      <a class="version" href="../releases/2026-12-21/lancedb_13_59.html">v0.43.0-beta.16</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Python sync queries and PyarrowDatasetAdapter now keep empty select projections instead of ignoring them; remove empty select calls if you expected all columns.</p>
+  <p class="new">Add continuous stateless pagination for vector search queries.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-18T23:05:01+00:00">2026-12-18</time>
+      <a class="project" href="../projects/dagster.html">dagster</a>
+      <a class="version" href="../releases/2026-12-18/dagster_23_05.html">1.13.35</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> GraphQL latestMaterializationByPartition now errors above 10,000 partitions in total, so pass partitions in smaller batches across separate requests.</p>
+  <p class="new">Select dbt models by access, version, or test_type in select and exclude for dagster-dbt assets.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-17T22:59:47+00:00">2026-12-17</time>
+      <a class="project" href="../projects/uv.html">uv</a>
+      <a class="version" href="../releases/2026-12-17/uv_22_59.html">0.14.0</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> On macOS and Windows uv now trusts system certificates, so HTTPS may fail; set the TLS CA store to bundled to restore old behavior.</p>
+  <p class="new">Save disk space with a content-addressed cache that stores one copy of identical wheels across indexes.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-17T06:22:45+00:00">2026-12-17</time>
+      <a class="project" href="../projects/lancedb.html">lancedb</a>
+      <a class="version" href="../releases/2026-12-17/lancedb_06_22.html">v0.43.0-beta.15</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Expose row version columns in DataFusion tables, so queries can read each row&#39;s version information.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-17T05:00:00+00:00">2026-12-17</time>
+      <a class="project" href="../projects/lancedb.html">lancedb</a>
+      <a class="version" href="../releases/2026-12-17/lancedb_05_00.html">v0.43.0-beta.14</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Set max_concurrency for Bedrock embeddings in the Python library to control how many requests run in parallel.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-16T23:13:52+00:00">2026-12-16</time>
+      <a class="project" href="../projects/lancedb.html">lancedb</a>
+      <a class="version" href="../releases/2026-12-16/lancedb_23_13.html">v0.43.0-beta.13</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Python Function constructor arguments are now bound to a Function version, so code that created or registered functions may need updating.</p>
+  <p class="new">Set max_concurrency when generating AssetFeed embeddings in Python to control how many requests run at once.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-16T21:39:26+00:00">2026-12-16</time>
+      <a class="project" href="../projects/uv.html">uv</a>
+      <a class="version" href="../releases/2026-12-16/uv_21_39.html">0.13.17</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Choose bundled TLS roots, system TLS roots, or both for secure connections using a new command-line option.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-16T18:53:29+00:00">2026-12-16</time>
+      <a class="project" href="../projects/lancedb.html">lancedb</a>
+      <a class="version" href="../releases/2026-12-16/lancedb_18_53.html">v0.43.0-beta.12</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Function value producers are now looked up by stable row ID, so code relying on the previous lookup behavior must be updated.</p>
+  <p class="new">Look up Function value producers by stable row ID instead of by position.</p>
+  
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-16T18:19:47+00:00">2026-12-16</time>
+      <a class="project" href="../projects/lancedb.html">lancedb</a>
+      <a class="version" href="../releases/2026-12-16/lancedb_18_19.html">v0.43.0-beta.11</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> Invalid inputs that were previously accepted, such as boolean limits, null row IDs and bad embedding counts, now raise errors; fix the calling code.</p>
+  <p class="new">Add several kinds of columns to a table in a single add_columns call.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-16T03:51:36+00:00">2026-12-16</time>
+      <a class="project" href="../projects/uv.html">uv</a>
+      <a class="version" href="../releases/2026-12-16/uv_03_51.html">0.13.16</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Install wheels that lack a RECORD file, because uv now generates one from the extracted files.</p>
+  
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-15T19:43:42+00:00">2026-12-15</time>
+      <a class="project" href="../projects/dagster.html">dagster</a>
+      <a class="version" href="../releases/2026-12-15/dagster_19_43.html">1.13.34</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">See when each token was last used on the Tokens tab and the Provisioning page in the UI.</p>
+  
+
+  </li>
+
+</ol>
+
+</main>
+    <footer>
+        Briefs and poems are written by Claude from the release notes; the release
+        notes are the source of truth. Data for agents: <a href="../llms.txt">llms.txt</a>.
+        Missing a library? <a href="https://github.com/changelog-chronicles/project-list">Suggest it by pull request</a>.
+    </footer>
+    <script src="../filter.js" defer></script>
+</body>
+</html>
