@@ -3,6 +3,16 @@
   "github": "https://github.com/dlt-hub/dlt",
   "releases": [
     {
+      "version": "1.34.0",
+      "tag": "1.34.0",
+      "date": "2026-12-22T15:43:21+00:00",
+      "kind": "breaking",
+      "new": "Read Arrow data directly from SQL Server and Oracle drivers in sql_database, skipping Python rows for much faster loads.",
+      "breaking": "Merge into ClickHouse ReplicatedMergeTree tables with several replicas now fails before loading starts; use append or replace for those tables instead.",
+      "link": "https://github.com/dlt-hub/dlt/releases/tag/1.34.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "1.33.0",
       "tag": "1.33.0",
       "date": "2026-12-02T23:00:18+00:00",
