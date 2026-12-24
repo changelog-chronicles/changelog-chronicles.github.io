@@ -3,6 +3,16 @@
   "github": "https://github.com/plotly/plotly.py",
   "releases": [
     {
+      "version": "7.3.0",
+      "tag": "v7.3.0",
+      "date": "2026-12-23T20:31:01+00:00",
+      "kind": "feature",
+      "new": "Draw ternary scatter plots with WebGL using the new scatterternarygl trace.",
+      "breaking": "",
+      "link": "https://github.com/plotly/plotly.py/releases/tag/v7.3.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "7.2.0",
       "tag": "v7.2.0",
       "date": "2026-11-24T21:33:16+00:00",
