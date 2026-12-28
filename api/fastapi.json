@@ -3,6 +3,26 @@
   "github": "https://github.com/fastapi/fastapi",
   "releases": [
     {
+      "version": "0.169.1",
+      "tag": "0.169.1",
+      "date": "2026-12-27T20:43:16+00:00",
+      "kind": "fix",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/fastapi/fastapi/releases/tag/0.169.1",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
+      "version": "0.169.0",
+      "tag": "0.169.0",
+      "date": "2026-12-27T12:53:17+00:00",
+      "kind": "feature",
+      "new": "Expose your FastAPI app as an MCP server using the new app.mcp() method built on FastMCP.",
+      "breaking": "",
+      "link": "https://github.com/fastapi/fastapi/releases/tag/0.169.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.168.5",
       "tag": "0.168.5",
       "date": "2026-12-25T15:26:02+00:00",
