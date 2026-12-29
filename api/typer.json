@@ -3,6 +3,26 @@
   "github": "https://github.com/fastapi/typer",
   "releases": [
     {
+      "version": "0.30.3",
+      "tag": "0.30.3",
+      "date": "2026-12-28T18:26:15+00:00",
+      "kind": "fix",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/fastapi/typer/releases/tag/0.30.3",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
+      "version": "0.30.2",
+      "tag": "0.30.2",
+      "date": "2026-12-28T14:31:26+00:00",
+      "kind": "fix",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/fastapi/typer/releases/tag/0.30.2",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.30.1",
       "tag": "0.30.1",
       "date": "2026-12-26T13:11:05+00:00",

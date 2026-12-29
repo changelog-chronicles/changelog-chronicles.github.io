@@ -3,6 +3,26 @@
   "github": "https://github.com/fastapi/fastapi",
   "releases": [
     {
+      "version": "0.170.1",
+      "tag": "0.170.1",
+      "date": "2026-12-28T18:22:16+00:00",
+      "kind": "fix",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/fastapi/fastapi/releases/tag/0.170.1",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
+      "version": "0.170.0",
+      "tag": "0.170.0",
+      "date": "2026-12-28T17:03:34+00:00",
+      "kind": "feature",
+      "new": "Respond to HEAD requests automatically on routes that are defined for GET, without writing separate HEAD handlers.",
+      "breaking": "",
+      "link": "https://github.com/fastapi/fastapi/releases/tag/0.170.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.169.1",
       "tag": "0.169.1",
       "date": "2026-12-27T20:43:16+00:00",

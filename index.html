@@ -27,17 +27,92 @@
 
 <div class="filters" hidden>
 
-  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">26</span></button>
+  <button type="button" class="kind kind-breaking" data-kind="breaking" aria-pressed="false">breaking <span class="count">23</span></button>
 
-  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">20</span></button>
+  <button type="button" class="kind kind-feature" data-kind="feature" aria-pressed="false">feature <span class="count">21</span></button>
 
-  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">10</span></button>
+  <button type="button" class="kind kind-fix" data-kind="fix" aria-pressed="false">fix <span class="count">12</span></button>
 
   <button type="button" class="kind kind-maintenance" data-kind="maintenance" aria-pressed="false">maintenance <span class="count">4</span></button>
 
 </div>
 
 <ol class="releases">
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-12-28T18:26:15+00:00">2026-12-28</time>
+      <a class="project" href="projects/typer.html">typer</a>
+      <a class="version" href="releases/2026-12-28/typer_18_26.html">0.30.3</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-12-28T18:22:16+00:00">2026-12-28</time>
+      <a class="project" href="projects/fastapi.html">fastapi</a>
+      <a class="version" href="releases/2026-12-28/fastapi_18_22.html">0.170.1</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="feature">
+    <div class="head">
+      <time datetime="2026-12-28T17:03:34+00:00">2026-12-28</time>
+      <a class="project" href="projects/fastapi.html">fastapi</a>
+      <a class="version" href="releases/2026-12-28/fastapi_17_03.html">0.170.0</a>
+      <span class="kind kind-feature">feature</span>
+      
+    </div>
+    
+  
+  <p class="new">Respond to HEAD requests automatically on routes that are defined for GET, without writing separate HEAD handlers.</p>
+  
+
+  </li>
+
+  <li data-kind="fix">
+    <div class="head">
+      <time datetime="2026-12-28T14:31:26+00:00">2026-12-28</time>
+      <a class="project" href="projects/typer.html">typer</a>
+      <a class="version" href="releases/2026-12-28/typer_14_31.html">0.30.2</a>
+      <span class="kind kind-fix">fix</span>
+      
+    </div>
+    
+  
+  
+  <p class="quiet">Nothing new for users.</p>
+
+  </li>
+
+  <li data-kind="breaking">
+    <div class="head">
+      <time datetime="2026-12-28T11:51:38+00:00">2026-12-28</time>
+      <a class="project" href="projects/lancedb.html">lancedb</a>
+      <a class="version" href="releases/2026-12-28/lancedb_11_51.html">v0.43.0-beta.17</a>
+      <span class="kind kind-breaking">breaking</span>
+      
+    </div>
+    
+  <p class="breaking"><strong>Breaking:</strong> StreamingDataset ranks now read distinct rows, Jina embeds URL-shaped strings as text, and permutation sampling changed; recheck training and embedding code.</p>
+  <p class="new">Train on contiguous windows of rows from a table using permutations in StreamingDataset.</p>
+  
+
+  </li>
 
   <li data-kind="fix">
     <div class="head">
@@ -861,81 +936,6 @@
   
   <p class="new">Offer completions for generated attributes and methods on Django model classes and instances in the language server.</p>
   
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-12-03T09:55:57+00:00">2026-12-03</time>
-      <a class="project" href="projects/dbt.html">dbt</a>
-      <a class="version" href="releases/2026-12-03/dbt_09_55.html">v2.0.15</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> state:modified and state:modified.macros now also select models when only a dispatched macro implementation changes, so CI selections may grow; review them.</p>
-  <p class="new">Allow empty or omitted artifact source account lists to include all accounts in the selected deployment.</p>
-  
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-12-03T09:33:15+00:00">2026-12-03</time>
-      <a class="project" href="projects/lancedb.html">lancedb</a>
-      <a class="version" href="releases/2026-12-03/lancedb_09_33.html">v0.43.0-beta.2</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Merge insert was reworked to be Scannable-based with spill support, so check any merge insert code against the new behavior.</p>
-  <p class="new">Stream query results with an optional total hit count instead of waiting for the full result set.</p>
-  
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-12-03T08:14:47+00:00">2026-12-03</time>
-      <a class="project" href="projects/dbt.html">dbt</a>
-      <a class="version" href="releases/2026-12-03/dbt_08_14.html">v2.0.15-test-pypi</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> Secrets from DBT_ENV_SECRET_ variables are now masked as ***** in all command output and telemetry; update anything that parsed or relied on those values.</p>
-  <p class="new">Include all accounts in the selected deployment by leaving the artifact source account list empty or omitted.</p>
-  
-
-  </li>
-
-  <li data-kind="breaking">
-    <div class="head">
-      <time datetime="2026-12-02T23:00:18+00:00">2026-12-02</time>
-      <a class="project" href="projects/dlt.html">dlt</a>
-      <a class="version" href="releases/2026-12-02/dlt_23_00.html">1.33.0</a>
-      <span class="kind kind-breaking">breaking</span>
-      
-    </div>
-    
-  <p class="breaking"><strong>Breaking:</strong> A nested table whose write disposition differs from its root now raises SchemaCorruptedException; give the nested table a primary key to decouple it.</p>
-  <p class="new">Update installed verified sources in place while keeping your local edits, with three-way merge and conflict options.</p>
-  
-
-  </li>
-
-  <li data-kind="fix">
-    <div class="head">
-      <time datetime="2026-12-02T09:30:41+00:00">2026-12-02</time>
-      <a class="project" href="projects/dbt.html">dbt</a>
-      <a class="version" href="releases/2026-12-02/dbt_09_30.html">v1.12.8</a>
-      <span class="kind kind-fix">fix</span>
-      
-    </div>
-    
-  
-  
-  <p class="quiet">Nothing new for users.</p>
 
   </li>
 
