@@ -3,6 +3,26 @@
   "github": "https://github.com/fastapi/typer",
   "releases": [
     {
+      "version": "0.31.1",
+      "tag": "0.31.1",
+      "date": "2026-12-29T23:34:33+00:00",
+      "kind": "fix",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/fastapi/typer/releases/tag/0.31.1",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
+      "version": "0.31.0",
+      "tag": "0.31.0",
+      "date": "2026-12-29T15:11:09+00:00",
+      "kind": "feature",
+      "new": "Use set, frozenset, and variable-length tuples as parameter types in your Typer command line apps.",
+      "breaking": "",
+      "link": "https://github.com/fastapi/typer/releases/tag/0.31.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.30.3",
       "tag": "0.30.3",
       "date": "2026-12-28T18:26:15+00:00",
