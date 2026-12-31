@@ -3,6 +3,46 @@
   "github": "https://github.com/fastapi/typer",
   "releases": [
     {
+      "version": "0.35.0",
+      "tag": "0.35.0",
+      "date": "2026-12-31T00:30:28+00:00",
+      "kind": "feature",
+      "new": "Validate CLI parameters with min_length, max_length and pattern constraints.",
+      "breaking": "",
+      "link": "https://github.com/fastapi/typer/releases/tag/0.35.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
+      "version": "0.34.0",
+      "tag": "0.34.0",
+      "date": "2026-12-30T18:08:06+00:00",
+      "kind": "feature",
+      "new": "Set greater-than and less-than limits on CLI parameters using the new gt and lt options.",
+      "breaking": "",
+      "link": "https://github.com/fastapi/typer/releases/tag/0.34.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
+      "version": "0.33.0",
+      "tag": "0.33.0",
+      "date": "2026-12-30T13:36:08+00:00",
+      "kind": "feature",
+      "new": "Use ge and le to set inclusive numeric bounds on CLI parameters, replacing the now deprecated min and max.",
+      "breaking": "",
+      "link": "https://github.com/fastapi/typer/releases/tag/0.33.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
+      "version": "0.32.0",
+      "tag": "0.32.0",
+      "date": "2026-12-30T09:55:17+00:00",
+      "kind": "feature",
+      "new": "Declare repeated command-line options whose values are fixed-length tuples, so each repetition of the option takes a set number of values.",
+      "breaking": "",
+      "link": "https://github.com/fastapi/typer/releases/tag/0.32.0",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.31.1",
       "tag": "0.31.1",
       "date": "2026-12-29T23:34:33+00:00",

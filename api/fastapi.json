@@ -3,6 +3,46 @@
   "github": "https://github.com/fastapi/fastapi",
   "releases": [
     {
+      "version": "0.170.8",
+      "tag": "0.170.8",
+      "date": "2026-12-30T18:53:21+00:00",
+      "kind": "fix",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/fastapi/fastapi/releases/tag/0.170.8",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
+      "version": "0.170.7",
+      "tag": "0.170.7",
+      "date": "2026-12-30T16:12:43+00:00",
+      "kind": "fix",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/fastapi/fastapi/releases/tag/0.170.7",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
+      "version": "0.170.6",
+      "tag": "0.170.6",
+      "date": "2026-12-30T12:46:52+00:00",
+      "kind": "fix",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/fastapi/fastapi/releases/tag/0.170.6",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
+      "version": "0.170.5",
+      "tag": "0.170.5",
+      "date": "2026-12-30T10:16:13+00:00",
+      "kind": "fix",
+      "new": "",
+      "breaking": "",
+      "link": "https://github.com/fastapi/fastapi/releases/tag/0.170.5",
+      "brief_by": "brief-v2.sonnet-5-5.medium"
+    },
+    {
       "version": "0.170.4",
       "tag": "0.170.4",
       "date": "2026-12-29T23:06:02+00:00",
