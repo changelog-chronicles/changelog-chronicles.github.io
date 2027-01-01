@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:01:19+00:00",
+  "updated": "2027-01-01T02:01:03+00:00",
   "packages": [
     {
       "package": "altair",
@@ -39,9 +39,9 @@
     {
       "package": "fastapi",
       "url": "api/fastapi.json",
-      "latest_version": "0.170.8",
-      "latest_date": "2026-12-30T18:53:21+00:00",
-      "updated": "2026-12-31T02:01:09+00:00"
+      "latest_version": "0.170.9",
+      "latest_date": "2026-12-31T14:58:10+00:00",
+      "updated": "2027-01-01T02:01:03+00:00"
     },
     {
       "package": "httpx",
